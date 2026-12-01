@@ -50,7 +50,7 @@
     "@types/node": "^22.16.4",
     "@types/sanitize-html": "^2.16.1",
     "@unocss/astro": "^66.10.5",
-    "@unocss/eslint-plugin": "^66.10.5",
+    "@unocss/eslint-plugin": "^66.13.0",
     "@unocss/preset-attributify": "^66.10.5",
     "@unocss/reset": "^66.10.5",
     "@unocss/transformer-directives": "^66.10.5",
