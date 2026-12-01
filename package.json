@@ -40,7 +40,7 @@
     "sharp": "^0.35.4"
   },
   "devDependencies": {
-    "@antfu/eslint-config": "^9.5.1",
+    "@antfu/eslint-config": "^10.0.0",
     "@astrojs/check": "^0.9.10",
     "@astrojs/markdown-remark": "^7.3.1",
     "@iconify-json/mdi": "^1.2.3",
